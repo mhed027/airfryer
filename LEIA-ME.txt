@@ -1,0 +1,11 @@
+COMO COLOCAR O SITE NO AR COM GITHUB + VERCEL
+
+1. Crie uma conta em github.com e clique em "New repository". De um nome, deixe como "Public" ou "Private" e clique em "Create repository".
+2. Na tela seguinte, clique em "uploading an existing file".
+3. Arraste para la TODOS os arquivos e pastas que estao junto deste LEIA-ME (index.html, termos.html, privacidade.html, vercel.json, as pastas "assets" e "img" etc). Arraste o conteudo, nao a pasta de fora.
+4. Clique em "Commit changes".
+5. Crie uma conta em vercel.com usando "Continue with GitHub".
+6. Clique em "Add New" > "Project", escolha o repositorio e clique em "Import".
+7. Em "Framework Preset" deixe "Other" e nao mude mais nada. Clique em "Deploy".
+
+O arquivo vercel.json precisa ir junto: sem ele as paginas de Termos e Privacidade nao abrem.
