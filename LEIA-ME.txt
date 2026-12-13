@@ -1,13 +1,31 @@
-PÁGINA DE VENDAS - AIR FRYER (versão ceia de Natal, com lombo e 3 bônus)
+PÁGINA DE VENDAS - AIR FRYER (versão melhorada em 13/12/2026)
+
+O QUE MUDOU NESTA VERSÃO
+- Cronômetro da oferta e "60% OFF HOJE" mantidos como no original.
+- Barra inferior de compra sempre ativa, desde a abertura da página.
+- Meta Pixel 1462243735499289 instalado: PageView, ViewContent (R$ 19,90)
+  e InitiateCheckout (R$ 19,90) no clique de qualquer botão de compra.
+- Microsoft Clarity instalado (projeto zsgvwkb407).
+- Cada botão de compra ganhou src próprio (lp_hero, lp_oferta, lp_final,
+  lp_barra_fixa) e as UTMs da URL agora são repassadas ao checkout da Cakto.
+- Total com taxa (R$ 20,89) aparece já no topo, sem surpresa no checkout.
+- Imagem de compartilhamento (WhatsApp/Instagram) e dados estruturados.
+- Acessibilidade: pular para o conteúdo, foco visível, prévias com nome.
+- Animação de entrada contida com GSAP, respeitando movimento reduzido.
+  Sem JavaScript, a página continua completa e visível.
+- Arquivos novos: assets/melhorias.css e assets/melhorias.js.
+  Os bundles React antigos da página principal saíram (não eram mais usados).
 
 COMO ATUALIZAR NO GITHUB
 1. Abra o seu repositório (mhed027/airfryer) no GitHub.
 2. Clique em "Add file" > "Upload files".
 3. Arraste para lá TUDO o que está dentro desta pasta, incluindo as pastas
-   "assets" e "img" inteiras (do mesmo jeito que você fez da última vez).
-4. Espere a lista de arquivos terminar de carregar e clique em "Commit changes".
-5. A Vercel atualiza o site sozinha em cerca de 1 minuto.
-   Depois, abra o site e aperte Ctrl + F5 para ver a versão nova.
+   "assets" e "img" inteiras.
+4. Espere carregar e clique em "Commit changes".
+5. A Vercel atualiza sozinha em cerca de 1 minuto. Depois, Ctrl + F5.
+6. Para conferir o Pixel: abra o site publicado e veja no Gerenciador de
+   Eventos (Testar eventos) o PageView e o ViewContent; clique num botão
+   de compra e confira o InitiateCheckout. O Clarity aparece no painel
+   dele alguns minutos depois da primeira visita.
 
-Os arquivos com o mesmo nome são substituídos automaticamente.
-Arquivos antigos que sobrarem no repositório não atrapalham.
+Preço, checkout, imagens, bônus e páginas legais não foram alterados.
