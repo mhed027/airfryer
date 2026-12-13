@@ -1,0 +1,13 @@
+PÁGINA DE VENDAS - AIR FRYER (versão ceia de Natal, com lombo e 3 bônus)
+
+COMO ATUALIZAR NO GITHUB
+1. Abra o seu repositório (mhed027/airfryer) no GitHub.
+2. Clique em "Add file" > "Upload files".
+3. Arraste para lá TUDO o que está dentro desta pasta, incluindo as pastas
+   "assets" e "img" inteiras (do mesmo jeito que você fez da última vez).
+4. Espere a lista de arquivos terminar de carregar e clique em "Commit changes".
+5. A Vercel atualiza o site sozinha em cerca de 1 minuto.
+   Depois, abra o site e aperte Ctrl + F5 para ver a versão nova.
+
+Os arquivos com o mesmo nome são substituídos automaticamente.
+Arquivos antigos que sobrarem no repositório não atrapalham.
