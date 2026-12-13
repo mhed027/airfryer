@@ -1,11 +1,13 @@
-COMO COLOCAR O SITE NO AR COM GITHUB + VERCEL
+PÁGINA DE VENDAS - AIR FRYER (versão ceia de Natal, com lombo e 3 bônus)
 
-1. Crie uma conta em github.com e clique em "New repository". De um nome, deixe como "Public" ou "Private" e clique em "Create repository".
-2. Na tela seguinte, clique em "uploading an existing file".
-3. Arraste para la TODOS os arquivos e pastas que estao junto deste LEIA-ME (index.html, termos.html, privacidade.html, vercel.json, as pastas "assets" e "img" etc). Arraste o conteudo, nao a pasta de fora.
-4. Clique em "Commit changes".
-5. Crie uma conta em vercel.com usando "Continue with GitHub".
-6. Clique em "Add New" > "Project", escolha o repositorio e clique em "Import".
-7. Em "Framework Preset" deixe "Other" e nao mude mais nada. Clique em "Deploy".
+COMO ATUALIZAR NO GITHUB
+1. Abra o seu repositório (mhed027/airfryer) no GitHub.
+2. Clique em "Add file" > "Upload files".
+3. Arraste para lá TUDO o que está dentro desta pasta, incluindo as pastas
+   "assets" e "img" inteiras (do mesmo jeito que você fez da última vez).
+4. Espere a lista de arquivos terminar de carregar e clique em "Commit changes".
+5. A Vercel atualiza o site sozinha em cerca de 1 minuto.
+   Depois, abra o site e aperte Ctrl + F5 para ver a versão nova.
 
-O arquivo vercel.json precisa ir junto: sem ele as paginas de Termos e Privacidade nao abrem.
+Os arquivos com o mesmo nome são substituídos automaticamente.
+Arquivos antigos que sobrarem no repositório não atrapalham.
