@@ -47,8 +47,32 @@ section[id], header[id] { scroll-margin-top: 76px; }
   will-change: auto;
 }
 
-/* Barra fixa de compra: sempre ativa, desde a abertura da página */
-.fixa { transform: translateY(0); }
+/* Barra fixa de compra: sempre ativa (mobile e desktop) */
+.lp .fixa {
+  display: flex;
+  transform: translateY(0);
+  justify-content: center;
+  background: #fffcf6;
+}
+.lp .fixa .t {
+  flex: 0 1 auto;
+}
+.lp .fixa .btn {
+  flex: 1;
+  max-width: 340px;
+}
+@media (min-width: 900px) {
+  .lp .fixa {
+    display: flex;
+    gap: 24px;
+    padding: 12px 24px;
+  }
+  .lp .fixa .t b {
+    display: inline;
+    margin-left: 8px;
+    margin-right: 10px;
+  }
+}
 body { padding-bottom: 92px; }
 
 /* Press feedback do CTA */
